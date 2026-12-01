@@ -1,0 +1,28 @@
+{
+  "target": "https://tickets.thefair.com/",
+  "resp": [
+    {
+      "s": 200,
+      "url": "https://www.cdn-net.com/s2?t=AeP4Ny6AvrR3cNYiiKKRmqnD&x=1&sid=5d3a60b89e540700&tid=547-1LFQkTST0VUgMg4jcx2Nj",
+      "body": "<html>\n  <body>\n    <script>\n      if (window.parent !== window) {\n        window.parent.postMessage({\n          type: 'collector_submission_success',\n          frameId: window.name,\n          status: 200\n        }, '*');\n      }\n    </script>\n  </body>\n</html>\n<script id=\"f5_cspm\">(function(){var f"
+    }
+  ],
+  "events": [
+    {
+      "ts": 1796164954809,
+      "diff": {
+        "before": {
+          "webdriver": true,
+          "automation": true,
+          "hc": "12",
+          "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        },
+        "after": {
+          "webdriver": false,
+          "automation": false,
+          "hc": "16"
+        }
+      }
+    }
+  ]
+}

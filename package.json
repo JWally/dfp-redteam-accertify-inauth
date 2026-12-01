@@ -1,0 +1,10 @@
+{
+  "name": "dfp-redteam-accertify-inauth",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Accertify Device Intelligence / InAuth InBrowser (cdn-net.com) live red-team: fixed-XOR payload read, tamper re-encode accepted, forged _cc identity — on tickets.thefair.com + bodi.com (2026-12-01)",
+  "scripts": {},
+  "dependencies": {
+    "playwright": "^1.64.0"
+  }
+}
